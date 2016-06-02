@@ -8,13 +8,16 @@
 ### Technical Goals
 * gain and offset calibration capability
 * Use good hardware abstraction
-* choose a build system: buildpp, SCons, make, ...?
-* How to manage multiple configurations, applications, MCUs, boards, ...?
-* use tests: unit, integration, functional
-* choose a test harness: cpputest, ...?
-* use doxygen
 * make it possible to run/ simulate applications on the development machine
 * version information via UART at startup
+
+### Tools to Use
+* use doxygen
+* use a build system: buildpp, SCons, make, ...
+* manage multiple configurations, applications, MCUs, boards, ...
+* use tests: unit, integration, functional
+* use a test harness: cpputest, ...
+* use static analysis: [list of tools](https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis#C.2C_C.2B.2B)
 
 
 ## Application: `adc-tiny`
