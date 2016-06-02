@@ -10,6 +10,7 @@
 * Use good hardware abstraction
 * make it possible to run/ simulate applications on the development machine
 * version information via UART at startup
+* bootloader for encrypted firmware images
 
 ### Tools to Use
 * use doxygen
