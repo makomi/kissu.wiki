@@ -7,7 +7,7 @@
 
 ### Technical Goals
 * gain and offset calibration capability
-* Use good hardware abstraction
+* use hardware abstraction
 * make it possible to run/ simulate applications on the development machine
 * version information via UART at startup
 * bootloader for encrypted firmware images
