@@ -22,19 +22,3 @@
 * use tests: unit, integration, functional
 * use a test harness: cpputest, ...
 * use static analysis: [list of tools](https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis#C.2C_C.2B.2B)
-
-
-## Application: `adc-tiny`
-### Description
-The "Wattuino Nanite 841" board comes with an ATtiny841 and is extremely small.
-The first application will be to use it as a cheap external ADC:
-It will convert analog voltage signals to raw digital ADC values and transmit them via SPI to a Raspberry Pi.
-
-### Requirements
-Configuration:
-* select active ADC channels: 1..12 (12)
-* set ADC resolution: 10..14 bit (12)
-* ...?
-
-### Data Sheets
-ATtiny841: ...
