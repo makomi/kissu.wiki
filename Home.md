@@ -42,7 +42,7 @@ ATtiny841: ...
 
 ## Roadmap
 ### v0.1 SDK: basic decisions
-- [ ] define and document adc-tiny requirements
+- [ ] define adc-tiny requirements
 - [ ] hardware abstraction details
   - [ ] folder structure
   - [ ] interfaces
