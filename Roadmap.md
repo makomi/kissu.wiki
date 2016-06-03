@@ -3,7 +3,7 @@
 - [ ] hardware abstraction details
   - [ ] folder structure
   - [ ] interfaces
-- [ ] build system
+- [X] build system: Make
 - [ ] configuration management
 
 **v0.2 SDK: basic setup**
