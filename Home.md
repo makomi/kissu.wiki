@@ -10,6 +10,9 @@
 * use hardware abstraction
 * make it possible to run/ simulate applications on the development machine
 * version information via UART at startup
+* command line interface via UART
+  * output current configuration
+  * set configuration parameters
 * bootloader for encrypted firmware images
 
 ### Tools to Use
