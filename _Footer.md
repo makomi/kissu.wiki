@@ -1,1 +1,1 @@
-**kissu - keeping it simple and straightforward for u**
+**kissu - keeping it simple and straightforward for you**
