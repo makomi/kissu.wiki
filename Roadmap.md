@@ -3,7 +3,7 @@
 - [ ] hardware abstraction details
   - [ ] folder structure
   - [ ] interfaces
-- [X] build system: [Make](https://www.gnu.org/software/make/)
+- [X] build system: [GNU Make](https://www.gnu.org/software/make/)
 - [ ] configuration management
 - [X] license: [GPL v2](http://www.gnu.org/licenses/gpl-2.0.html)
 - [ ] add README file
