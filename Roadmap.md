@@ -7,6 +7,7 @@
 - [ ] configuration management
 - [X] license: [GPL v2](http://www.gnu.org/licenses/gpl-2.0.html)
 - [ ] add README file
+- [ ] define error handling values
 
 **v0.2 SDK: basic setup**
 - [ ] setup build system
@@ -23,6 +24,6 @@
 - [ ] hardcoded configuration (set at compile time)
 - [ ] ... more details as soon as the requirements are set
 
-**v1.1 SDK: tests**
+**v1.1 SDK: testing**
 - [ ] write unit tests
 - [ ] write functional tests
