@@ -11,8 +11,9 @@
 
 **v0.2 SDK: basic setup**
 - [ ] setup build system
-- [ ] folder structure
 - [ ] minimal hardware abstraction implementation
+  - [ ] folder structure
+  - [ ] interfaces
 
 **v0.3 SDK: implementation of basic drivers**
 - [ ] UART (great for debugging)
