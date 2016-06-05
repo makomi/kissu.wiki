@@ -7,7 +7,7 @@
   - [ ] hardware abstraction: folder structure, interfaces
   - [ ] modules
 - [ ] configuration management
-- [ ] error handling
+- [ ] [return values](Coding-Conventions#return-values)
 - [ ] README file
 
 **v0.2 SDK: basic setup**
