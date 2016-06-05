@@ -2,12 +2,12 @@
 - [X] license: [GPL v2](http://www.gnu.org/licenses/gpl-2.0.html)
 - [X] build system: [GNU Make](https://www.gnu.org/software/make/)
 - [X] coding standard: [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf)
+- [X] [return values](Coding-Conventions#return-values)
 - [ ] define `adc-tiny` requirements
 - [ ] architecture
   - [ ] hardware abstraction: folder structure, interfaces
   - [ ] modules
 - [ ] configuration management
-- [ ] [return values](Coding-Conventions#return-values)
 - [ ] README file
 
 **v0.2 SDK: basic setup**
