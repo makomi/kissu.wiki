@@ -3,7 +3,7 @@
 - [X] build system: [GNU Make](https://www.gnu.org/software/make/)
 - [X] coding standard: [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf)
 - [X] [return values](Coding-Conventions#return-values)
-- [ ] define `adc-tiny` requirements
+- [ ] define [[App: adc-tiny]] requirements
 - [ ] architecture
   - [ ] hardware abstraction: folder structure, interfaces
   - [ ] modules
