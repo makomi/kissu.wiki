@@ -1,3 +1,8 @@
+| Board | Supplier | MCU | Radio | Family | Vendor |
+|-------|----------|-----|-------|--------|--------|
+| Wattuino Nanite 841| [Watterott](http://www.watterott.com/en/Wattuino-Nanite841) | ATtiny841 | n/a | tinyAVR | Atmel |
+
+
 ### Hardware
 ![Wattuino Nanite841](https://github.com/watterott/wattuino/raw/master/hardware/Wattuino-Nanite841_v10.jpg)
 
@@ -15,9 +20,8 @@
 * shop: [Wattuino Nanite 841](http://www.watterott.com/en/Wattuino-Nanite841)
 * source: [watterott/wattuino](https://github.com/watterott/wattuino)
 
-
 ### MCU
-| MCU 		| ATtiny841		|
+| MCU 		| ATtiny841 |
 |:------------- |:--------------------- |
 | Family	| tinyAVR |
 | Vendor	| Atmel |
