@@ -16,7 +16,7 @@
 * USB Bootloader
   * [Micronucleus](https://github.com/micronucleus/micronucleus)
   * compatible with [Arduino IDE](https://github.com/watterott/wattuino/tree/master/software/Arduino#watterott-board-support-package) (bootloader started via reset button)
-* shop: [Wattuino Nanite 841](http://www.watterott.com/en/Wattuino-Nanite841)
+* shop: [Watterott](http://www.watterott.com/en/Wattuino-Nanite841)
 * source: [watterott/wattuino](https://github.com/watterott/wattuino)
 
 ### Pin Mapping
