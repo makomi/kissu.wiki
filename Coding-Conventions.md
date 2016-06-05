@@ -3,7 +3,7 @@
 
 ### Return values
 All functions must return one of the following values:
-* logical value: `0` or `!=0`
+* logic value: `0` or `!=0`
 * error code (`<0`, `0`, `NULL`) or status value (`>0`)
 * a pointer
 * for I/O functions: count of read or written bytes/values
