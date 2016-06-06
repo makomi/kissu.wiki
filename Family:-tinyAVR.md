@@ -1,5 +1,4 @@
 ### Atmel AVR Toolchain
-The only supported platform currently is Atmel's AVR architecture. 
 It's four big parts are avr-gcc, binutils, avr-libc, and avr-gdb:
 * [Linux](http://www.atmel.com/tools/ATMELAVRTOOLCHAINFORLINUX.aspx)
 * [Windows](http://www.atmel.com/tools/ATMELAVRTOOLCHAINFORWINDOWS.aspx)
