@@ -1,7 +1,7 @@
 ### Board
 | Board | Supplier | MCU | Radio | Family | Vendor | Status |
 |-------|----------|-----|-------|--------|--------|--------|
-| Wattuino Nanite 841| [Watterott](http://www.watterott.com/en/Wattuino-Nanite841) | [ATtiny841](MCU%3A-ATtiny841) | n/a | [tinyAVR](Family%3A-tinyAVR) | Atmel | no support |
+| Wattuino Nanite 841| [Watterott](http://www.watterott.com/en/Wattuino-Nanite841) | [ATtiny841](MCU%3A-ATtiny841) | n/a | [tinyAVR](Family%3A-tinyAVR) | Atmel | in progress |
 
 ![Wattuino Nanite841](https://github.com/watterott/wattuino/raw/master/hardware/Wattuino-Nanite841_v10.jpg)
 
@@ -24,3 +24,18 @@
 
 ### User Interface
 no LEDs or buttons besides the reset button
+
+### Support
+| Feature     | Status |
+|-------------|--------|
+| GPIO        | n/a |
+| ADC         | n/a |
+| SPI         | n/a |
+| I2C         | n/a |
+| USART       | n/a |
+| timer       | n/a |
+| EEPROM      | n/a |
+| power modes | n/a |
+| BOD         | n/a |
+| watchdog    | n/a |
+
