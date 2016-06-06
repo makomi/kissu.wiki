@@ -11,4 +11,4 @@
   * [[Board: Wattuino Nanite 841]]
 
 ## Applications
-* [adc tiny](App%3A-adc-tiny)
+* [adc-tiny](App%3A-adc-tiny)
