@@ -1,4 +1,4 @@
-**v0.1 SDK: basic decisions**
+**v0.0 SDK: basic decisions**
 - [X] license: [GPL v2](http://www.gnu.org/licenses/gpl-2.0.html)
 - [X] build system: [GNU Make](https://www.gnu.org/software/make/)
 - [X] coding standard: [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf)
@@ -10,14 +10,14 @@
 - [ ] configuration management
 - [ ] README file
 
-**v0.2 SDK: basic setup**
+**v0.1 SDK: basic setup**
 - [ ] setup basic architecture
 - [ ] setup build system
 - [ ] basic GPIO driver
 - [ ] basic timer
 - [ ] hello world: blinking LED
 
-**v0.3 SDK: implementation of basic drivers**
+**v0.2 SDK: implementation of basic drivers**
 - [ ] UART (great for debugging)
 - [ ] ADC
 - [ ] SPI
