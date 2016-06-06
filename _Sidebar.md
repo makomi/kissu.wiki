@@ -1,6 +1,6 @@
 ## [[Home]]
 
-## Orga
+## Org
 * [[General Project Ideas]]
 * [[Roadmap]]
 * [[History]]
