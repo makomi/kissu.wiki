@@ -12,3 +12,6 @@
 
 ## Applications
 * [adc-tiny](App%3A-adc-tiny)
+
+## MCUs
+* [ATtiny841](MCU%3A-ATtiny841)
