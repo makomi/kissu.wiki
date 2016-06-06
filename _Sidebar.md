@@ -3,7 +3,6 @@
 ## Org
 * [[General Project Ideas]]
 * [[Roadmap]]
-* [[History]]
 * [[Coding Conventions]]
 
 ## Platforms
