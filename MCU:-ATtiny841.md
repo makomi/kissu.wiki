@@ -1,7 +1,7 @@
 ### Atmel AVR ATtiny841
 | MCU 		| ATtiny841 |
 |:------------- |:--------------------- |
-| Family	| tinyAVR |
+| Family	| [tinyAVR](Family%3A-tinyAVR) |
 | Vendor	| Atmel |
 | Flash		| 8KB |
 | EEPROM	| 512B |
