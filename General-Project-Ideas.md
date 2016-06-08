@@ -12,6 +12,7 @@
   * output current configuration
   * set configuration parameters
 * bootloader for encrypted firmware images
+* SDK: C99, applications: C and C++
 
 ### Tools to Use
 * use doxygen
