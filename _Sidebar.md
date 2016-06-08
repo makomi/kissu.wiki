@@ -4,6 +4,7 @@
 * [[General Project Ideas]]
 * [[Roadmap]]
 * [[Coding Conventions]]
+* [[FAQ]]
 
 ## Platforms
 * [[Family: tinyAVR]]
