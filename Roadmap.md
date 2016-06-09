@@ -1,7 +1,6 @@
 **v0.0 SDK: basic decisions**
 - [X] license: [LGPL v2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
-- [ ] build system: [GNU Make](https://www.gnu.org/software/make/), GNU Build System aka Autotools, CMake, buildpp, SCons, ...
-- [ ] configuration management
+- [ ] build system, configuration management: [GNU Make](https://www.gnu.org/software/make/), GNU Build System aka Autotools, CMake, buildpp, SCons, ...
 - [X] coding standard: [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf)
 - [X] [return values](Coding-Conventions#return-values)
 - [ ] define [adc-tiny](App%3A-adc-tiny) requirements
