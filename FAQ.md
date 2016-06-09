@@ -10,9 +10,7 @@
 * I want to learn how it works ... it looks interesting
 * Python is it's only dependency
 
-``Make`` flavors and build systems that were considered: [GNU Make](https://www.gnu.org/software/make/), GNU Build System aka Autotools, and CMake
-
-If SCons turns out to be to complex/ cumbersome/ unfit for my purposes, I will try GNU Make next.
+``Make`` flavors and build systems that were considered: [GNU Make](https://www.gnu.org/software/make/), GNU Build System aka Autotools, and CMake. If SCons turns out to be too cumbersome, I will try GNU Make next.
 
 More information on SCons:
 * [Official website](http://scons.org/)
