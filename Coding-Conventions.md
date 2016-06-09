@@ -1,5 +1,5 @@
 ### General
-* code shall be [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf) compliant
+* SDK code shall be [C99](http://www.open-std.org/jtc1/sc22/WG14/www/docs/n1256.pdf) compliant
 
 ### Return values
 All functions must return one of the following values:
